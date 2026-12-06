@@ -103,16 +103,12 @@
     </div>
 
     <!-- INSTRUCCIÓN PARA TI: Cuando tengas tu video de presentación subido a YouTube o Vimeo, reemplaza el div interior por tu <iframe> -->
-    <div class="relative aspect-video w-full rounded-2xl bg-zinc-900/90 border border-zinc-800 overflow-hidden flex flex-col items-center justify-center text-center p-8">
-      <div class="w-16 h-16 rounded-full bg-red-600/15 border border-red-500/40 flex items-center justify-center mb-4">
+    <div class="relative aspect-video w-full rounded-2xl bg-zinc-900/90 border border-zinc-800 overflow-hidden flex items-center justify-center p-8">
+      <div class="w-16 h-16 rounded-full bg-red-600/15 border border-red-500/40 flex items-center justify-center">
         <svg class="w-7 h-7 text-red-500 ml-1" fill="currentColor" viewBox="0 0 24 24">
           <path d="M8 5v14l11-7z"/>
         </svg>
       </div>
-      <h3 data-i18n="intro_placeholder_title" class="text-lg font-semibold text-white mb-2">Espacio listo para tu video de presentación</h3>
-      <p data-i18n="intro_placeholder_desc" class="text-sm text-zinc-400 max-w-md">
-        Aquí irá el reproductor embebido de YouTube o Vimeo donde te presentas, explicas tu proceso y muestras tus mejores trabajos.
-      </p>
     </div>
   </section>
 
@@ -317,8 +313,6 @@
         intro_kicker: "Conóceme",
         intro_title: "Video de presentación",
         intro_duration: "Quién soy • Cómo trabajo • Muestra de edición",
-        intro_placeholder_title: "Espacio listo para tu video de presentación",
-        intro_placeholder_desc: "Aquí irá el reproductor embebido de YouTube o Vimeo donde te presentas, explicas tu proceso y muestras tus mejores trabajos.",
         projects_kicker: "Portafolio",
         projects_title: "Proyectos seleccionados",
         filter_all: "Todos",
@@ -371,8 +365,6 @@
         intro_kicker: "Meet Me",
         intro_title: "Intro Video",
         intro_duration: "Who I am • How I work • Editing showcase",
-        intro_placeholder_title: "Ready for your Intro Video",
-        intro_placeholder_desc: "Your embedded YouTube or Vimeo player where you introduce yourself, walk through your process, and showcase your best work will live here.",
         projects_kicker: "Portfolio",
         projects_title: "Selected projects",
         filter_all: "All",
@@ -538,7 +530,6 @@
       }
     ];
 
-    // PROYECTOS EN ORDEN (SUP. IZQ -> SUP. DER -> INF. IZQ -> INF. DER)
     const proyectosData = [
       {
         id: 1,
@@ -807,3 +798,12 @@
   </script>
 </body>
 </html>
+```[cite: 12]
+
+Para actualizar el sitio ya publicado en GitHub Pages:
+
+* Guarda este código en tu archivo `index.html` local.
+* Entra a tu repositorio `portafolio-joaquin` en GitHub, haz clic en el archivo `index.html`, pulsa el icono de lápiz (**Edit this file**) arriba a la derecha, reemplaza el contenido por el nuevo código y haz clic en **Commit changes**.
+* Espera alrededor de un minuto y recarga tu página con `Ctrl + F5` para ver el cambio sin texto.
+
+<FollowUp label="¿Quieres que revisemos algún otro ajuste visual o de texto en tu página?" query="Ayúdame a revisar mi index.html y hacer algún otro ajuste de estilo o contenido."/>
