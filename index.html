@@ -403,4 +403,462 @@
         copy_discord_btn: "Copiar usuario de Discord",
         copied_feedback: "¡Copiado!",
         footer_role: "Editor de Video",
-        modal_
+        modal_pending: "Video pendiente"
+      },
+      en: {
+        nav_intro: "Intro Video",
+        nav_projects: "Projects",
+        nav_channel: "My Channel",
+        nav_profile: "Profile",
+        nav_workflow: "Workflow",
+        nav_skills: "Premiere Pro",
+        nav_cert: "Certification",
+        nav_contact: "Contact",
+        hero_badge: "9 years of experience • Adobe Premiere Pro",
+        hero_title: "Editing skills for any kind of video you imagine",
+        hero_subtitle: "Narrative editing, pacing, sound design, and color in Adobe Premiere Pro to turn raw footage into videos that hold attention from start to finish.",
+        hero_cta_projects: "View projects",
+        hero_cta_contact: "Let's talk about your video",
+        intro_kicker: "Meet Me",
+        intro_title: "Intro Video",
+        intro_duration: "Who I am • How I work • Editing showcase",
+        video_pending: "Video pending",
+        projects_kicker: "Portfolio",
+        projects_title: "Selected projects",
+        filter_all: "All",
+        filter_youtube: "YouTube",
+        filter_commercial: "Commercial",
+        filter_short: "Short-Form",
+        filter_podcast: "Podcast",
+        channel_kicker: "Real Archive",
+        channel_title: "My YouTube Channel",
+        channel_desc: "A real look at how I edited a couple of years ago and my style when making personal projects, experimenting, or editing just for fun.",
+        channel_cta: "Visit @FlaksFlaks12",
+        watch_on_yt: "Watch on YouTube",
+        profile_kicker: "Profile",
+        profile_title: "9 years building from a kid's creativity",
+        profile_p1: "Editing might look simple on the surface, but at an advanced level it is an entire world of tools that demands creative judgment and technical mastery. At age 10, I started teaching myself Adobe Premiere Pro from scratch, mastering the fundamentals all the way to a professional standard.",
+        profile_p2: "Over the years, I turned that curiosity into real-world versatility—editing school productions, creating content for my own YouTube channel, experimenting with new formats, and helping people around me bring their video ideas to life.",
+        workflow_kicker: "Process",
+        workflow_title: "My workflow",
+        skills_kicker: "Technical Mastery",
+        skills_title: "Premiere Pro Specialties",
+        skills_subtitle: "From raw footage to final cut: technical precision and speed at every production stage.",
+        cert_kicker: "Training & Credential",
+        cert_title: "Certification",
+        cert_badge: "Udemy • Adobe Certified Instructor",
+        cert_course_title: "Adobe Premiere 2026: Complete Course",
+        cert_desc: "This certificate comes from a Udemy course comprising 17 hours of video content, plus additional time spent completing exercises, taking notes, and thoroughly absorbing the material—an up-to-date course taught by an Adobe Certified Instructor who has been using the software since 2013.",
+        cert_verify_btn: "Verify certificate on Udemy",
+        contact_kicker: "Contact",
+        contact_title: "Looking to hire a video editor?",
+        contact_desc: "I primarily look for steady, ongoing partnerships (such as a fixed monthly video package), while also remaining open to hourly rates. Available for YouTube channels, brands, podcasts, and social content:",
+        contact_email_label: "Email",
+        contact_preferred: "Primary",
+        contact_send_btn: "Send email",
+        contact_phone_label: "Phone / WhatsApp",
+        contact_call_btn: "Call",
+        contact_discord_hint: "Great for creators & teams",
+        copy_btn: "Copy",
+        copy_discord_btn: "Copy Discord username",
+        copied_feedback: "Copied!",
+        footer_role: "Video Editor",
+        modal_pending: "Video pending"
+      }
+    };
+
+    const channelVideos = [
+      {
+        id: "short-2024",
+        tag: { es: "Short • Referencia hace 2 años", en: "Short • 2-Year Reference" },
+        date: { es: "29 de septiembre de 2024", en: "September 29, 2024" },
+        title: { es: "Short de ritmo rápido en formato vertical", en: "Fast-paced vertical Short" },
+        desc: {
+          es: "Muestra de cómo era mi edición en formato Short hace dos años: ritmo ágil, remates visuales y cortes pensados para mantener la atención en vertical.",
+          en: "A look at my Short-form editing two years ago: snappy pacing, visual punchlines, and cuts built to hold attention in vertical format."
+        },
+        embedUrl: "https://www.youtube.com/embed/CFY8LueoPFU",
+        watchUrl: "https://youtube.com/shorts/CFY8LueoPFU?si=gz5_2efxAFEFwZ69"
+      },
+      {
+        id: "tutorial-2024",
+        tag: { es: "Tutorial • Alta eficiencia (< 1 min)", en: "Tutorial • High efficiency (< 1 min)" },
+        date: { es: "28 de septiembre de 2024", en: "September 28, 2024" },
+        title: { es: "Tutorial directo y visual de menos de un minuto", en: "Concise, visual under-1-minute tutorial" },
+        desc: {
+          es: "Uno de los videos con mayor tracción del canal (+6.7k vistas con ~1,400 suscriptores): explica una solución de juego de forma clara, directa y apoyada en recursos visuales sin rellenos.",
+          en: "One of the channel's strongest performers (6.7k+ views with ~1,400 subscribers): breaks down a gameplay tip clearly in under a minute using helpful visual cues with zero fluff."
+        },
+        embedUrl: "https://www.youtube.com/embed/sLONYderhy0",
+        watchUrl: "https://www.youtube.com/watch?v=sLONYderhy0"
+      },
+      {
+        id: "casual-2024",
+        tag: { es: "Casual & Experimental • 2D + 3D", en: "Casual & Experimental • 2D + 3D" },
+        date: { es: "3 de noviembre de 2024", en: "November 3, 2024" },
+        title: { es: "Edición casual, humor y mezcla 2D / 3D", en: "Casual edit, humor & 2D / 3D blend" },
+        desc: {
+          es: "Un video ligero y entretenido donde combino recursos 2D y 3D con un tono cercano, mientras repaso mis primeros videos caseros que confirman mis inicios desde los 10 años.",
+          en: "A fun, lighthearted edit blending 2D and 3D elements with an easygoing vibe, while revisiting early rough uploads that show my roots starting at age 10."
+        },
+        embedUrl: "https://www.youtube.com/embed/Zkhxn7z0G40",
+        watchUrl: "https://youtu.be/Zkhxn7z0G40?si=5C_1PqZUscv5YA_O"
+      }
+    ];
+
+    const workflowSteps = [
+      {
+        num: "01",
+        title: { es: "Recepción del proyecto", en: "Project intake" },
+        desc: {
+          es: "Definimos especificaciones clave: tipo de video, formato, ritmo deseado y estilo visual.",
+          en: "Defining key specs: video type, format, target pacing, and visual style."
+        }
+      },
+      {
+        num: "02",
+        title: { es: "Planeación", en: "Planning" },
+        desc: {
+          es: "Organizo mis recursos y el material recibido mediante guiones y apuntes para tener una estructura clara.",
+          en: "Organizing assets and client footage using scripts and notes to establish a clear structure."
+        }
+      },
+      {
+        num: "03",
+        title: { es: "Edición esencial", en: "Essential cut" },
+        desc: {
+          es: "Corrijo detalles técnicos del material y construyo la estructura narrativa base según lo acordado.",
+          en: "Fixing technical issues in raw assets and building the core narrative structure as requested."
+        }
+      },
+      {
+        num: "04",
+        title: { es: "Edición avanzada", en: "Advanced polish" },
+        desc: {
+          es: "Integro gráficos, diseño sonoro, color y recursos audiovisuales sobre la estructura sólida.",
+          en: "Layering graphics, sound design, color grading, and audiovisual assets onto the locked structure."
+        }
+      },
+      {
+        num: "05",
+        title: { es: "Entrega final", en: "Final delivery" },
+        desc: {
+          es: "Exportación optimizada con espacio abierto para ajustes o modificaciones si se requieren.",
+          en: "Optimized final export with room for revisions or fine-tuning whenever needed."
+        }
+      }
+    ];
+
+    const premiereSkills = [
+      {
+        title: { es: "Montaje narrativo y ritmo", en: "Narrative editing & pacing" },
+        desc: {
+          es: "Cortes precisos, transiciones fluidas, cortes J y L, y ganchos visuales diseñados para retener audiencia desde los primeros segundos.",
+          en: "Precision cuts, seamless transitions, J-cuts & L-cuts, and visual hooks engineered to hold viewer retention from the first seconds."
+        }
+      },
+      {
+        title: { es: "Color con Lumetri", en: "Lumetri Color" },
+        desc: {
+          es: "Balance de blancos, igualación de cámaras, corrección limpia y creación de looks cinematográficos consistentes.",
+          en: "White balance, multi-camera matching, clean color correction, and consistent cinematic looks."
+        }
+      },
+      {
+        title: { es: "Gráficos y movimiento", en: "Graphics & motion" },
+        desc: {
+          es: "Plantillas personalizadas, subtítulos dinámicos de alta eficiencia, máscaras, seguimiento y animaciones limpias y suaves.",
+          en: "Custom motion templates, fast dynamic subtitles, masking, tracking, and clean, smooth animations."
+        }
+      },
+      {
+        title: { es: "Diseño sonoro y mezcla", en: "Sound design & mixing" },
+        desc: {
+          es: "Limpieza de diálogos, atmósferas, impactos, sincronización musical, ecualización y manejo avanzado de Essential Sound.",
+          en: "Dialogue cleanup, ambiences, impacts, music sync, EQ balancing, and advanced Essential Sound workflows."
+        }
+      },
+      {
+        title: { es: "Edición multicámara", en: "Multi-cam editing" },
+        desc: {
+          es: "Sincronización exacta por audio o código de tiempo y flujo ligero con proxies para proyectos en alta resolución y formato podcast.",
+          en: "Exact audio/timecode sync and lightweight proxy workflows for high-resolution shoots and podcast productions."
+        }
+      },
+      {
+        title: { es: "Adaptación multiformato", en: "Multi-format adaptation" },
+        desc: {
+          es: "Auto Reframe inteligente y entregas optimizadas para cualquier relación de aspecto, plataforma o campaña.",
+          en: "Smart Auto Reframe and optimized exports tailored to every aspect ratio, platform, and campaign."
+        }
+      }
+    ];
+
+    const proyectosData = [
+      {
+        id: 1,
+        category: "youtube",
+        title: {
+          es: "Falso Documental: El Robo del Queso en Roblox",
+          en: "Mockumentary: The Roblox Cheese Heist"
+        },
+        desc: {
+          es: "Caso absurdo llevado a tono documental serio con animación en Roblox, investigación narrativa, tensión sonora y edición enganchante de principio a fin.",
+          en: "An absurd premise treated like a serious investigative documentary with custom Roblox animation, gripping pacing, and sound design that holds attention."
+        },
+        thumbnailUrl: "",
+        videoEmbedUrl: ""
+      },
+      {
+        id: 2,
+        category: "commercial",
+        title: {
+          es: "Comercial Épico de Élitras (Minecraft + Blender)",
+          en: "Epic Elytra Commercial (Minecraft + Blender)"
+        },
+        desc: {
+          es: "Spot promocional de vuelo con élitras combinando escenas de Minecraft y animación en Blender, ritmo comercial, color y diseño sonoro de impacto.",
+          en: "High-energy commercial showcasing Elytra flight by blending Minecraft and Blender animation, punchy pacing, color polish, and impactful sound design."
+        },
+        thumbnailUrl: "",
+        videoEmbedUrl: ""
+      },
+      {
+        id: 3,
+        category: "short",
+        title: {
+          es: "Short Relatable: Verdades de Todos en Video",
+          en: "Relatable Short: Universal Video Moments"
+        },
+        desc: {
+          es: "Formato corto al estilo de mis piezas de Minecraft sobre situaciones universales que todos vivimos, con edición dinámica y gancho desde el segundo uno.",
+          en: "Short-form piece in the spirit of my Minecraft edits tackling relatable everyday moments with fast cuts and immediate retention from the first second."
+        },
+        thumbnailUrl: "",
+        videoEmbedUrl: ""
+      },
+      {
+        id: 4,
+        category: "podcast",
+        title: {
+          es: "Podcast Multicámara con Peluches (Cámara de Teléfono)",
+          en: "Multi-Cam Plush Podcast (Phone Camera)"
+        },
+        desc: {
+          es: "Podcast multicámara protagonizado por peluches grabado con teléfono, enfocado en demostrar limpieza de audio, corrección de color y rescate de imagen.",
+          en: "Multi-cam podcast starring plushies shot on a phone camera, built to showcase audio cleanup, color correction, and image enhancement."
+        },
+        thumbnailUrl: "",
+        videoEmbedUrl: ""
+      },
+      {
+        id: 5,
+        category: "youtube",
+        title: {
+          es: "Gameplay con Reto: Misiones de Atraco en NOTORIETY",
+          en: "Challenge Gameplay: NOTORIETY Heist Runs"
+        },
+        desc: {
+          es: "Video entretenido de Roblox jugando misiones criminales en NOTORIETY bajo una condición divertida, con buen ritmo, humor y edición pensada para no aburrir.",
+          en: "Fun Roblox gameplay tackling criminal missions in NOTORIETY with a playful twist, tight comedic pacing, and engaging edits throughout."
+        },
+        thumbnailUrl: "",
+        videoEmbedUrl: ""
+      },
+      {
+        id: 6,
+        category: "commercial",
+        title: {
+          es: "Pruebas Multiformato y Duración (5s, 15s, 30s)",
+          en: "Multi-Format & Duration Tests (5s, 15s, 30s)"
+        },
+        desc: {
+          es: "Compilación de pruebas de un mismo anuncio adaptado a duraciones de 5, 15 y 30 segundos y distintos formatos de red manteniendo claridad y fuerza visual.",
+          en: "Side-by-side ad adaptations across 5s, 15s, and 30s cutdowns and multiple social formats while keeping pacing, framing, and message sharp."
+        },
+        thumbnailUrl: "",
+        videoEmbedUrl: ""
+      }
+    ];
+
+    function renderChannelVideos() {
+      const grid = document.getElementById('channel-videos-grid');
+      grid.innerHTML = channelVideos.map(v => `
+        <article class="rounded-2xl bg-zinc-900/75 border border-zinc-800 hover:border-zinc-700 overflow-hidden flex flex-col justify-between transition">
+          <div>
+            <div class="aspect-video w-full bg-black border-b border-zinc-800 overflow-hidden">
+              <iframe
+                src="${v.embedUrl}"
+                title="${v.title[currentLang]}"
+                class="w-full h-full"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="p-5">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="text-[11px] uppercase tracking-wider text-red-400 font-semibold">${v.tag[currentLang]}</span>
+                <span class="text-xs text-zinc-500">${v.date[currentLang]}</span>
+              </div>
+              <h3 class="text-lg font-bold text-white mb-2">${v.title[currentLang]}</h3>
+              <p class="text-sm text-zinc-400 leading-relaxed">${v.desc[currentLang]}</p>
+            </div>
+          </div>
+          <div class="px-5 pb-5 pt-1">
+            <a href="${v.watchUrl}" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-xs font-medium text-zinc-300 hover:text-red-400 transition">
+              <span>${translations[currentLang].watch_on_yt}</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function copyContact(text, btn) {
+      navigator.clipboard.writeText(text).then(() => {
+        const key = btn.getAttribute('data-i18n');
+        btn.textContent = translations[currentLang].copied_feedback;
+        btn.classList.add('border-emerald-500', 'text-emerald-300');
+        setTimeout(() => {
+          btn.textContent = translations[currentLang][key];
+          btn.classList.remove('border-emerald-500', 'text-emerald-300');
+        }, 1800);
+      });
+    }
+
+    function renderFilters() {
+      const container = document.getElementById('filter-buttons');
+      const cats = [
+        { key: 'all', label: translations[currentLang].filter_all },
+        { key: 'youtube', label: translations[currentLang].filter_youtube },
+        { key: 'commercial', label: translations[currentLang].filter_commercial },
+        { key: 'short', label: translations[currentLang].filter_short },
+        { key: 'podcast', label: translations[currentLang].filter_podcast }
+      ];
+
+      container.innerHTML = cats.map(c => `
+        <button onclick="setFilter('${c.key}')"
+          class="px-3.5 py-1.5 rounded-lg text-xs font-medium border transition ${
+            currentFilter === c.key
+              ? 'bg-red-600 border-red-500 text-white'
+              : 'bg-zinc-900 border-zinc-800 text-zinc-400 hover:text-white'
+          }">
+          ${c.label}
+        </button>
+      `).join('');
+    }
+
+    function renderProjects() {
+      const grid = document.getElementById('projects-grid');
+      const filtered = currentFilter === 'all'
+        ? proyectosData
+        : proyectosData.filter(p => p.category === currentFilter);
+
+      grid.innerHTML = filtered.map(p => `
+        <article onclick="openModal(${p.id})"
+          class="group cursor-pointer rounded-2xl bg-zinc-900/70 border border-zinc-800 hover:border-zinc-700 overflow-hidden transition flex flex-col">
+          <div class="relative aspect-video bg-zinc-950 flex items-center justify-center overflow-hidden">
+            ${
+              p.thumbnailUrl
+                ? `<img src="${p.thumbnailUrl}" alt="${p.title[currentLang]}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />`
+                : `<div class="text-zinc-600 text-xs uppercase tracking-widest flex flex-col items-center gap-2">
+                     <span class="w-10 h-10 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center text-red-500 group-hover:scale-110 transition">▶</span>
+                     <span>16:9 Preview</span>
+                   </div>`
+            }
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-[11px] uppercase tracking-wider text-red-400 font-semibold">${p.category}</span>
+              <h3 class="text-lg font-bold text-white mt-1 mb-2 group-hover:text-red-400 transition">${p.title[currentLang]}</h3>
+              <p class="text-sm text-zinc-400 leading-relaxed">${p.desc[currentLang]}</p>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderWorkflow() {
+      const grid = document.getElementById('workflow-grid');
+      grid.innerHTML = workflowSteps.map(step => `
+        <div class="p-6 rounded-2xl bg-zinc-900/60 border border-zinc-800/90 flex flex-col justify-between">
+          <div>
+            <span class="font-display text-2xl font-bold text-red-500 block mb-3">${step.num}</span>
+            <h3 class="text-base font-bold text-white mb-2">${step.title[currentLang]}</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">${step.desc[currentLang]}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderSkills() {
+      const grid = document.getElementById('skills-grid');
+      grid.innerHTML = premiereSkills.map(skill => `
+        <div class="p-6 rounded-2xl bg-zinc-900/60 border border-zinc-800/90 hover:border-zinc-700 transition">
+          <div class="w-2 h-2 rounded-full bg-red-500 mb-4"></div>
+          <h3 class="text-lg font-bold text-white mb-2">${skill.title[currentLang]}</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">${skill.desc[currentLang]}</p>
+        </div>
+      `).join('');
+    }
+
+    function setFilter(cat) {
+      currentFilter = cat;
+      renderFilters();
+      renderProjects();
+    }
+
+    function applyLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang][key]) {
+          el.textContent = translations[lang][key];
+        }
+      });
+
+      renderFilters();
+      renderProjects();
+      renderChannelVideos();
+      renderWorkflow();
+      renderSkills();
+    }
+
+    function openModal(id) {
+      const project = proyectosData.find(p => p.id === id);
+      if (!project) return;
+
+      document.getElementById('modal-category').textContent = project.category;
+      document.getElementById('modal-title').textContent = project.title[currentLang];
+      document.getElementById('modal-desc').textContent = project.desc[currentLang];
+
+      const container = document.getElementById('modal-video-container');
+      if (project.videoEmbedUrl) {
+        container.innerHTML = `<iframe src="${project.videoEmbedUrl}" class="w-full h-full" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
+      } else {
+        container.innerHTML = `<p class="text-sm font-medium text-zinc-400">${translations[currentLang].modal_pending}</p>`;
+      }
+
+      const modal = document.getElementById('video-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('video-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.getElementById('modal-video-container').innerHTML = '';
+    }
+
+    applyLanguage('en');
+  </script>
+</body>
+</html>
