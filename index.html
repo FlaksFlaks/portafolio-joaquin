@@ -39,13 +39,14 @@
         <span>Joaquín Molina</span>
       </a>
 
-      <nav class="hidden lg:flex items-center gap-7 text-sm text-zinc-400">
+      <nav class="hidden lg:flex items-center gap-6 text-sm text-zinc-400">
         <a href="#presentacion" data-i18n="nav_intro" class="hover:text-white transition">Intro Video</a>
         <a href="#proyectos" data-i18n="nav_projects" class="hover:text-white transition">Projects</a>
         <a href="#canal-youtube" data-i18n="nav_channel" class="hover:text-white transition">My Channel</a>
         <a href="#perfil" data-i18n="nav_profile" class="hover:text-white transition">Profile</a>
         <a href="#flujo" data-i18n="nav_workflow" class="hover:text-white transition">Workflow</a>
         <a href="#especialidades" data-i18n="nav_skills" class="hover:text-white transition">Premiere Pro</a>
+        <a href="#certificacion" data-i18n="nav_cert" class="hover:text-white transition">Certification</a>
         <a href="#contacto" data-i18n="nav_contact" class="hover:text-white transition">Contact</a>
       </nav>
 
@@ -197,6 +198,52 @@
     </div>
   </section>
 
+  <!-- CERTIFICACIÓN -->
+  <section id="certificacion" class="py-20 px-6 border-t border-zinc-900 bg-zinc-950/40">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-10">
+        <p data-i18n="cert_kicker" class="text-xs uppercase tracking-widest text-red-400 font-semibold mb-2">Training & Credential</p>
+        <h2 data-i18n="cert_title" class="text-3xl md:text-4xl font-bold text-white">Certification</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center rounded-2xl bg-zinc-900/70 border border-zinc-800 p-6 md:p-8">
+        <!-- IZQUIERDA: IMAGEN DEL CERTIFICADO -->
+        <div class="lg:col-span-6">
+          <div class="rounded-xl overflow-hidden border border-zinc-800 bg-zinc-950">
+            <img
+              src="./certificado-premiere-2026.jpg"
+              alt="Udemy Certificate - Adobe Premiere 2026: Complete Course"
+              class="w-full h-auto object-contain block"
+            />
+          </div>
+        </div>
+
+        <!-- DERECHA: EXPLICACIÓN DEL CERTIFICADO -->
+        <div class="lg:col-span-6 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-500/10 border border-red-500/30 text-xs text-red-300 font-medium">
+            <span data-i18n="cert_badge">Udemy • Adobe Certified Instructor</span>
+          </div>
+
+          <h3 data-i18n="cert_course_title" class="text-xl md:text-2xl font-bold text-white">
+            Adobe Premiere 2026: Complete Course
+          </h3>
+
+          <p data-i18n="cert_desc" class="text-zinc-300 text-base leading-relaxed">
+            This certificate comes from a Udemy course comprising 17 hours of video content, plus additional time spent completing exercises, taking notes, and thoroughly absorbing the material—an up-to-date course taught by an Adobe Certified Instructor who has been using the software since 2013.
+          </p>
+
+          <div class="pt-2">
+            <a href="https://ude.my/UC-d2a16224-425f-4483-b753-0a8fcc0f85a3" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 border border-zinc-700 text-zinc-100 text-xs font-medium transition">
+              <span data-i18n="cert_verify_btn">Verify certificate on Udemy</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- CONTACTO -->
   <section id="contacto" class="py-24 px-6 max-w-5xl mx-auto">
     <div class="text-center mb-12">
@@ -304,6 +351,7 @@
         nav_profile: "Perfil",
         nav_workflow: "Flujo",
         nav_skills: "Premiere Pro",
+        nav_cert: "Certificación",
         nav_contact: "Contacto",
         hero_badge: "9 años de experiencia • Adobe Premiere Pro",
         hero_title: "Habilidades de edición para cualquier tipo de video que imagines",
@@ -334,6 +382,12 @@
         skills_kicker: "Dominio Técnico",
         skills_title: "Especialidades en Premiere Pro",
         skills_subtitle: "Del metraje en bruto al corte final: precisión técnica y fluidez en cada etapa de producción.",
+        cert_kicker: "Formación y Credencial",
+        cert_title: "Certificación",
+        cert_badge: "Udemy • Instructor Certificado de Adobe",
+        cert_course_title: "Adobe Premiere 2026: Curso Completo",
+        cert_desc: "Este certificado es de un curso de Udemy el cuál tomó 17 horas de contenido y también horas para hacer los ejercicios, tomar apuntes y entender el contenido visto, el curso es actualizado y viene de parte de un instructor certificado de Adobe \"Adobe Certified Instructor\" el cuál usa el programa desde 2013.",
+        cert_verify_btn: "Verificar certificado en Udemy",
         contact_kicker: "Contacto",
         contact_title: "¿Buscas contratar a un editor de video?",
         contact_desc: "Busco principalmente colaboraciones estables y recurrentes (como un paquete fijo de videos al mes), aunque también estoy abierto a tarifas por hora. Disponible para canales de YouTube, marcas, podcasts y contenido en redes:",
@@ -356,6 +410,7 @@
         nav_profile: "Profile",
         nav_workflow: "Workflow",
         nav_skills: "Premiere Pro",
+        nav_cert: "Certification",
         nav_contact: "Contact",
         hero_badge: "9 years of experience • Adobe Premiere Pro",
         hero_title: "Editing skills for any kind of video you imagine",
@@ -386,6 +441,12 @@
         skills_kicker: "Technical Mastery",
         skills_title: "Premiere Pro Specialties",
         skills_subtitle: "From raw footage to final cut: technical precision and speed at every production stage.",
+        cert_kicker: "Training & Credential",
+        cert_title: "Certification",
+        cert_badge: "Udemy • Adobe Certified Instructor",
+        cert_course_title: "Adobe Premiere 2026: Complete Course",
+        cert_desc: "This certificate comes from a Udemy course comprising 17 hours of video content, plus additional time spent completing exercises, taking notes, and thoroughly absorbing the material—an up-to-date course taught by an Adobe Certified Instructor who has been using the software since 2013.",
+        cert_verify_btn: "Verify certificate on Udemy",
         contact_kicker: "Contact",
         contact_title: "Looking to hire a video editor?",
         contact_desc: "I primarily look for steady, ongoing partnerships (such as a fixed monthly video package), while also remaining open to hourly rates. Available for YouTube channels, brands, podcasts, and social content:",
