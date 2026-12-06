@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -40,24 +40,24 @@
       </a>
 
       <nav class="hidden lg:flex items-center gap-7 text-sm text-zinc-400">
-        <a href="#presentacion" data-i18n="nav_intro" class="hover:text-white transition">Presentación</a>
-        <a href="#proyectos" data-i18n="nav_projects" class="hover:text-white transition">Proyectos</a>
-        <a href="#canal-youtube" data-i18n="nav_channel" class="hover:text-white transition">Mi canal</a>
-        <a href="#perfil" data-i18n="nav_profile" class="hover:text-white transition">Perfil</a>
-        <a href="#flujo" data-i18n="nav_workflow" class="hover:text-white transition">Flujo</a>
+        <a href="#presentacion" data-i18n="nav_intro" class="hover:text-white transition">Intro Video</a>
+        <a href="#proyectos" data-i18n="nav_projects" class="hover:text-white transition">Projects</a>
+        <a href="#canal-youtube" data-i18n="nav_channel" class="hover:text-white transition">My Channel</a>
+        <a href="#perfil" data-i18n="nav_profile" class="hover:text-white transition">Profile</a>
+        <a href="#flujo" data-i18n="nav_workflow" class="hover:text-white transition">Workflow</a>
         <a href="#especialidades" data-i18n="nav_skills" class="hover:text-white transition">Premiere Pro</a>
-        <a href="#contacto" data-i18n="nav_contact" class="hover:text-white transition">Contacto</a>
+        <a href="#contacto" data-i18n="nav_contact" class="hover:text-white transition">Contact</a>
       </nav>
 
       <!-- SELECTOR DE BANDERAS (INGLÉS / ESPAÑOL) -->
-      <div class="flex items-center gap-2" aria-label="Selector de idioma">
+      <div class="flex items-center gap-2" aria-label="Language selector">
         <button id="btn-en" onclick="applyLanguage('en')" title="English"
-          class="lang-btn px-2.5 py-1.5 rounded-lg border border-zinc-800 bg-zinc-900/80 hover:border-zinc-600 transition flex items-center gap-1.5 text-xs font-medium text-zinc-200">
+          class="lang-btn active px-2.5 py-1.5 rounded-lg border border-zinc-800 bg-zinc-900/80 hover:border-zinc-600 transition flex items-center gap-1.5 text-xs font-medium text-zinc-200">
           <span class="text-base leading-none">🇺🇸</span>
           <span>EN</span>
         </button>
         <button id="btn-es" onclick="applyLanguage('es')" title="Español"
-          class="lang-btn active px-2.5 py-1.5 rounded-lg border border-zinc-800 bg-zinc-900/80 hover:border-zinc-600 transition flex items-center gap-1.5 text-xs font-medium text-zinc-200">
+          class="lang-btn px-2.5 py-1.5 rounded-lg border border-zinc-800 bg-zinc-900/80 hover:border-zinc-600 transition flex items-center gap-1.5 text-xs font-medium text-zinc-200">
           <span class="text-base leading-none">🇪🇸</span>
           <span>ES</span>
         </button>
@@ -69,25 +69,25 @@
   <section class="pt-32 pb-20 md:pt-40 md:pb-28 px-6 max-w-6xl mx-auto">
     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-900 border border-zinc-800 text-xs text-zinc-300 mb-6">
       <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-      <span data-i18n="hero_badge">9 años de experiencia • Adobe Premiere Pro</span>
+      <span data-i18n="hero_badge">9 years of experience • Adobe Premiere Pro</span>
     </div>
 
     <h1 data-i18n="hero_title" class="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white max-w-4xl leading-[1.1] mb-6">
-      Habilidades de edición para cualquier tipo de video que imagines
+      Editing skills for any kind of video you imagine
     </h1>
 
     <p data-i18n="hero_subtitle" class="text-zinc-400 text-lg md:text-xl max-w-2xl leading-relaxed mb-10">
-      Montaje narrativo, ritmo, diseño sonoro y color en Adobe Premiere Pro para transformar material en bruto en piezas que retienen de principio a fin.
+      Narrative editing, pacing, sound design, and color in Adobe Premiere Pro to turn raw footage into videos that hold attention from start to finish.
     </p>
 
     <div class="flex flex-wrap items-center gap-4">
       <a href="#proyectos" data-i18n="hero_cta_projects"
         class="px-6 py-3 rounded-xl bg-red-600 hover:bg-red-500 text-white font-medium text-sm transition">
-        Ver proyectos
+        View projects
       </a>
       <a href="#contacto" data-i18n="hero_cta_contact"
         class="px-6 py-3 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-zinc-200 font-medium text-sm transition">
-        Hablemos de tu video
+        Let's talk about your video
       </a>
     </div>
   </section>
@@ -96,10 +96,10 @@
   <section id="presentacion" class="py-12 px-6 max-w-6xl mx-auto">
     <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
       <div>
-        <p data-i18n="intro_kicker" class="text-xs uppercase tracking-widest text-red-400 font-semibold mb-1">Conóceme</p>
-        <h2 data-i18n="intro_title" class="text-2xl md:text-3xl font-bold text-white">Video de presentación</h2>
+        <p data-i18n="intro_kicker" class="text-xs uppercase tracking-widest text-red-400 font-semibold mb-1">Meet Me</p>
+        <h2 data-i18n="intro_title" class="text-2xl md:text-3xl font-bold text-white">Intro Video</h2>
       </div>
-      <span data-i18n="intro_duration" class="text-xs text-zinc-500">Quién soy • Cómo trabajo • Muestra de edición</span>
+      <span data-i18n="intro_duration" class="text-xs text-zinc-500">Who I am • How I work • Editing showcase</span>
     </div>
 
     <!-- INSTRUCCIÓN PARA TI: Cuando tengas tu video de presentación subido a YouTube o Vimeo, reemplaza el div interior por tu <iframe> -->
@@ -116,8 +116,8 @@
   <section id="proyectos" class="py-20 px-6 max-w-6xl mx-auto">
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
       <div>
-        <p data-i18n="projects_kicker" class="text-xs uppercase tracking-widest text-red-400 font-semibold mb-1">Portafolio</p>
-        <h2 data-i18n="projects_title" class="text-3xl font-bold text-white">Proyectos seleccionados</h2>
+        <p data-i18n="projects_kicker" class="text-xs uppercase tracking-widest text-red-400 font-semibold mb-1">Portfolio</p>
+        <h2 data-i18n="projects_title" class="text-3xl font-bold text-white">Selected projects</h2>
       </div>
 
       <!-- Filtros por categoría -->
@@ -132,10 +132,10 @@
     <div class="max-w-6xl mx-auto">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
         <div class="max-w-2xl">
-          <p data-i18n="channel_kicker" class="text-xs uppercase tracking-widest text-red-400 font-semibold mb-2">Archivo Real</p>
-          <h2 data-i18n="channel_title" class="text-3xl md:text-4xl font-bold text-white mb-3">Mi canal de YouTube</h2>
+          <p data-i18n="channel_kicker" class="text-xs uppercase tracking-widest text-red-400 font-semibold mb-2">Real Archive</p>
+          <h2 data-i18n="channel_title" class="text-3xl md:text-4xl font-bold text-white mb-3">My YouTube Channel</h2>
           <p data-i18n="channel_desc" class="text-zinc-400 text-base leading-relaxed">
-            Una muestra real de cómo editaba hace un par de años y de mi estilo cuando hago proyectos personales, experimento o edito por diversión.
+            A real look at how I edited a couple of years ago and my style when making personal projects, experimenting, or editing just for fun.
           </p>
         </div>
 
@@ -144,7 +144,7 @@
           <svg class="w-4 h-4 text-red-500" fill="currentColor" viewBox="0 0 24 24">
             <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
           </svg>
-          <span data-i18n="channel_cta">Visitar @FlaksFlaks12</span>
+          <span data-i18n="channel_cta">Visit @FlaksFlaks12</span>
         </a>
       </div>
 
@@ -156,17 +156,17 @@
   <section id="perfil" class="py-20 px-6 border-t border-zinc-900 bg-zinc-950/60">
     <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
       <div class="lg:col-span-5">
-        <p data-i18n="profile_kicker" class="text-xs uppercase tracking-widest text-red-400 font-semibold mb-2">Perfil</p>
+        <p data-i18n="profile_kicker" class="text-xs uppercase tracking-widest text-red-400 font-semibold mb-2">Profile</p>
         <h2 data-i18n="profile_title" class="text-3xl md:text-4xl font-bold text-white leading-tight">
-          9 años construyendo desde la creatividad de un niño
+          9 years building from a kid's creativity
         </h2>
       </div>
       <div class="lg:col-span-7 space-y-5 text-zinc-300 text-base md:text-lg leading-relaxed">
         <p data-i18n="profile_p1">
-          Editar puede parecer sencillo a simple vista, pero a nivel avanzado es un universo de herramientas que exige criterio y dominio técnico. A los 10 años empecé a aprender Adobe Premiere Pro por iniciativa propia y desde cero, dominando cada base hasta llevarlo a un nivel profesional.
+          Editing might look simple on the surface, but at an advanced level it is an entire world of tools that demands creative judgment and technical mastery. At age 10, I started teaching myself Adobe Premiere Pro from scratch, mastering the fundamentals all the way to a professional standard.
         </p>
         <p data-i18n="profile_p2">
-          Con los años transformé esa curiosidad en versatilidad real: editando proyectos escolares, produciendo contenido para mi propio canal de YouTube, experimentando con nuevos formatos y ayudando a personas cercanas a dar vida a sus ideas en video.
+          Over the years, I turned that curiosity into real-world versatility—editing school productions, creating content for my own YouTube channel, experimenting with new formats, and helping people around me bring their video ideas to life.
         </p>
       </div>
     </div>
@@ -175,8 +175,8 @@
   <!-- MI FLUJO DE TRABAJO -->
   <section id="flujo" class="py-20 px-6 max-w-6xl mx-auto">
     <div class="mb-12">
-      <p data-i18n="workflow_kicker" class="text-xs uppercase tracking-widest text-red-400 font-semibold mb-2">Proceso</p>
-      <h2 data-i18n="workflow_title" class="text-3xl md:text-4xl font-bold text-white">Mi flujo de trabajo</h2>
+      <p data-i18n="workflow_kicker" class="text-xs uppercase tracking-widest text-red-400 font-semibold mb-2">Process</p>
+      <h2 data-i18n="workflow_title" class="text-3xl md:text-4xl font-bold text-white">My workflow</h2>
     </div>
 
     <div id="workflow-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5"></div>
@@ -186,8 +186,8 @@
   <section id="especialidades" class="py-20 px-6 border-t border-zinc-900 bg-zinc-950/60">
     <div class="max-w-6xl mx-auto">
       <div class="max-w-2xl mb-12">
-        <p data-i18n="skills_kicker" class="text-xs uppercase tracking-widest text-red-400 font-semibold mb-2">Dominio Técnico</p>
-        <h2 data-i18n="skills_title" class="text-3xl md:text-4xl font-bold text-white mb-3">Especialidades en Premiere Pro</h2>
+        <p data-i18n="skills_kicker" class="text-xs uppercase tracking-widest text-red-400 font-semibold mb-2">Technical Mastery</p>
+        <h2 data-i18n="skills_title" class="text-3xl md:text-4xl font-bold text-white mb-3">Premiere Pro Specialties</h2>
         <p data-i18n="skills_subtitle" class="text-zinc-400 text-base md:text-lg">
           Del metraje en bruto al corte final: precisión técnica y fluidez en cada etapa de producción.
         </p>
@@ -200,10 +200,10 @@
   <!-- CONTACTO -->
   <section id="contacto" class="py-24 px-6 max-w-5xl mx-auto">
     <div class="text-center mb-12">
-      <p data-i18n="contact_kicker" class="text-xs uppercase tracking-widest text-red-400 font-semibold mb-2">Contacto</p>
-      <h2 data-i18n="contact_title" class="text-3xl md:text-4xl font-bold text-white mb-4">¿Buscas contratar a un editor de video?</h2>
+      <p data-i18n="contact_kicker" class="text-xs uppercase tracking-widest text-red-400 font-semibold mb-2">Contact</p>
+      <h2 data-i18n="contact_title" class="text-3xl md:text-4xl font-bold text-white mb-4">Looking to hire a video editor?</h2>
       <p data-i18n="contact_desc" class="text-zinc-400 max-w-2xl mx-auto leading-relaxed">
-        Busco principalmente colaboraciones estables y recurrentes (como un paquete fijo de videos al mes), aunque también estoy abierto a tarifas por hora. Disponible para canales de YouTube, marcas, podcasts y contenido en redes:
+        I primarily look for steady, ongoing partnerships (such as a fixed monthly video package), while also remaining open to hourly rates. Available for YouTube channels, brands, podcasts, and social content:
       </p>
     </div>
 
@@ -212,8 +212,8 @@
       <div class="p-6 rounded-2xl bg-zinc-900/80 border border-red-500/40 flex flex-col justify-between gap-5">
         <div>
           <div class="flex items-center justify-between mb-3">
-            <span class="text-xs uppercase tracking-wider text-red-400 font-semibold" data-i18n="contact_email_label">Correo electrónico</span>
-            <span class="text-[11px] px-2 py-0.5 rounded-full bg-red-500/15 text-red-300 border border-red-500/30" data-i18n="contact_preferred">Principal</span>
+            <span class="text-xs uppercase tracking-wider text-red-400 font-semibold" data-i18n="contact_email_label">Email</span>
+            <span class="text-[11px] px-2 py-0.5 rounded-full bg-red-500/15 text-red-300 border border-red-500/30" data-i18n="contact_preferred">Primary</span>
           </div>
           <a href="mailto:joaquinmolinatorres12@gmail.com" class="text-white font-semibold text-sm sm:text-base break-all hover:text-red-400 transition block">
             joaquinmolinatorres12@gmail.com
@@ -222,11 +222,11 @@
         <div class="flex items-center gap-2 pt-2">
           <a href="mailto:joaquinmolinatorres12@gmail.com" data-i18n="contact_send_btn"
             class="flex-1 text-center px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white text-xs font-medium transition">
-            Enviar correo
+            Send email
           </a>
           <button onclick="copyContact('joaquinmolinatorres12@gmail.com', this)" data-i18n="copy_btn"
             class="px-3.5 py-2.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-200 text-xs font-medium transition">
-            Copiar
+            Copy
           </button>
         </div>
       </div>
@@ -234,7 +234,7 @@
       <!-- TARJETA 2: TELÉFONO -->
       <div class="p-6 rounded-2xl bg-zinc-900/60 border border-zinc-800 hover:border-zinc-700 transition flex flex-col justify-between gap-5">
         <div>
-          <span class="text-xs uppercase tracking-wider text-zinc-400 font-semibold block mb-3" data-i18n="contact_phone_label">Teléfono / WhatsApp</span>
+          <span class="text-xs uppercase tracking-wider text-zinc-400 font-semibold block mb-3" data-i18n="contact_phone_label">Phone / WhatsApp</span>
           <a href="tel:+13854829311" class="text-white font-semibold text-base hover:text-red-400 transition block">
             +1 (385) 482-9311
           </a>
@@ -242,11 +242,11 @@
         <div class="flex items-center gap-2 pt-2">
           <a href="tel:+13854829311" data-i18n="contact_call_btn"
             class="flex-1 text-center px-4 py-2.5 rounded-xl bg-zinc-800/90 hover:bg-zinc-800 border border-zinc-700 text-zinc-200 text-xs font-medium transition">
-            Llamar
+            Call
           </a>
           <button onclick="copyContact('+1 (385) 482-9311', this)" data-i18n="copy_btn"
             class="px-3.5 py-2.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-200 text-xs font-medium transition">
-            Copiar
+            Copy
           </button>
         </div>
       </div>
@@ -256,12 +256,12 @@
         <div>
           <span class="text-xs uppercase tracking-wider text-indigo-400 font-semibold block mb-3">Discord</span>
           <p class="text-white font-semibold text-base select-all">flaksflaks</p>
-          <p class="text-xs text-zinc-500 mt-1" data-i18n="contact_discord_hint">Ideal para creadores y equipos</p>
+          <p class="text-xs text-zinc-500 mt-1" data-i18n="contact_discord_hint">Great for creators & teams</p>
         </div>
         <div class="pt-2">
           <button onclick="copyContact('flaksflaks', this)" data-i18n="copy_discord_btn"
             class="w-full px-4 py-2.5 rounded-xl bg-indigo-600/20 hover:bg-indigo-600/30 border border-indigo-500/40 text-indigo-200 text-xs font-medium transition">
-            Copiar usuario de Discord
+            Copy Discord username
           </button>
         </div>
       </div>
@@ -270,7 +270,7 @@
 
   <!-- FOOTER -->
   <footer class="py-8 px-6 border-t border-zinc-900 text-center text-xs text-zinc-500">
-    <p>© <span id="year"></span> Joaquín Molina — <span data-i18n="footer_role">Editor de Video</span></p>
+    <p>© <span id="year"></span> Joaquín Molina — <span data-i18n="footer_role">Video Editor</span></p>
   </footer>
 
   <!-- MODAL DE REPRODUCCIÓN DE PROYECTO -->
@@ -293,7 +293,7 @@
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    let currentLang = 'es';
+    let currentLang = 'en';
     let currentFilter = 'all';
 
     const translations = {
@@ -794,16 +794,7 @@
       document.getElementById('modal-video-container').innerHTML = '';
     }
 
-    applyLanguage('es');
+    applyLanguage('en');
   </script>
 </body>
 </html>
-```[cite: 12]
-
-Para actualizar el sitio ya publicado en GitHub Pages:
-
-* Guarda este código en tu archivo `index.html` local.
-* Entra a tu repositorio `portafolio-joaquin` en GitHub, haz clic en el archivo `index.html`, pulsa el icono de lápiz (**Edit this file**) arriba a la derecha, reemplaza el contenido por el nuevo código y haz clic en **Commit changes**.
-* Espera alrededor de un minuto y recarga tu página con `Ctrl + F5` para ver el cambio sin texto.
-
-<FollowUp label="¿Quieres que revisemos algún otro ajuste visual o de texto en tu página?" query="Ayúdame a revisar mi index.html y hacer algún otro ajuste de estilo o contenido."/>
